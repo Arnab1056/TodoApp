@@ -1,0 +1,192 @@
+{
+   "checksum": "a6abd11de013a16a1fd807c3f92a1129",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "children": [ {
+               "date_added": "13312914709092630",
+               "date_last_used": "0",
+               "guid": "5a003aeb-e64a-4004-8a87-a0d718e2e7d4",
+               "id": "13",
+               "name": "Optimizing - Google Sheets",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://docs.google.com/spreadsheets/d/1N0d02lF0m6iK1k1CSjjotT8An0szGn99PBCB-yUzDA8/edit#gid=0",
+               "visit_count": 0
+            }, {
+               "date_added": "13312914958516065",
+               "date_last_used": "0",
+               "guid": "1e466960-c862-4e1d-a191-53656802d1e5",
+               "id": "14",
+               "name": "High Quality Luxury Jewelry from harrychadent.co.uk",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://harrychadent.co.uk/",
+               "visit_count": 0
+            }, {
+               "date_added": "13312918681152985",
+               "date_last_used": "0",
+               "guid": "73b6629f-561e-40fb-a496-b2f947117dc8",
+               "id": "15",
+               "name": "Shopify Plus",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://harrychadent-co-uk.myshopify.com/admin",
+               "visit_count": 0
+            } ],
+            "date_added": "13312914725848423",
+            "date_last_used": "0",
+            "date_modified": "13312918681152985",
+            "guid": "7a310a0e-7761-4b51-aa01-de932146a689",
+            "id": "12",
+            "name": "Optimize",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "children": [ {
+               "date_added": "13312917930029220",
+               "date_last_used": "0",
+               "guid": "024a9163-c5b4-4e29-8803-32ab28c0be64",
+               "id": "17",
+               "name": "Premier University-Student | Log-In",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "http://101.2.163.149/studenteng/Signin.aspx",
+               "visit_count": 0
+            } ],
+            "date_added": "13312917947493038",
+            "date_last_used": "0",
+            "date_modified": "13312917947493038",
+            "guid": "13ea27a2-ac66-488d-a818-e800dc931adb",
+            "id": "16",
+            "name": "Student Login",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "date_added": "13307783978336433",
+            "date_last_used": "0",
+            "guid": "4899df64-e0f8-4890-9303-5decb234bded",
+            "id": "18",
+            "name": "Analytical Geometry_ 2D and 3D ( PDFDrive ).pdf",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "file:///C:/Users/Arnab/Desktop/Analytical%20Geometry_%202D%20and%203D%20(%20PDFDrive%20).pdf",
+            "visit_count": 0
+         }, {
+            "date_added": "13307785661462260",
+            "date_last_used": "0",
+            "guid": "86e6c025-8e88-493b-bbed-22d537cd2873",
+            "id": "19",
+            "name": "harrychadent - Search",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.bing.com/search?q=harrychadent&cvid=16ae545273454856a365d530449bcfc9&aqs=edge.1.69i59i450l8...8.618617347j0j1&FORM=ANSPA1&PC=EDGEDB",
+            "visit_count": 0
+         } ],
+         "date_added": "13404277584050174",
+         "date_last_used": "0",
+         "date_modified": "13307785661462260",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "children": [  ],
+            "date_added": "13301663235895881",
+            "date_last_used": "0",
+            "date_modified": "13301663235895881",
+            "guid": "5a6e519e-7899-40f9-9721-af04228a8a35",
+            "id": "6",
+            "name": "Bookmark Bar",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "children": [  ],
+            "date_added": "13301663235896625",
+            "date_last_used": "0",
+            "date_modified": "13301663235896625",
+            "guid": "100aedd9-126c-4d04-98e8-7ddcada2a527",
+            "id": "7",
+            "name": "Other Bookmarks",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "children": [ {
+               "date_added": "13312914484948551",
+               "date_last_used": "0",
+               "guid": "2bd63676-1580-4171-9a3f-45f34a01188c",
+               "id": "9",
+               "name": "Folder - Google Drive",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://drive.google.com/drive/folders/1ap0F9-aGqsE0W6HBtxanNNTNE8S-X0SJ",
+               "visit_count": 0
+            }, {
+               "date_added": "13339184398646512",
+               "date_last_used": "0",
+               "guid": "4df4f4d1-9117-43c2-b6d5-026cc42aaa7b",
+               "id": "10",
+               "name": "Seller Dashboard",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://www.fiverr.com/users/designerarnab/seller_dashboard",
+               "visit_count": 0
+            }, {
+               "date_added": "13352581181305569",
+               "date_last_used": "0",
+               "guid": "ae8c7b4e-cba3-4525-9f3b-87febec5bd53",
+               "id": "11",
+               "meta_info": {
+                  "power_bookmark_meta": ""
+               },
+               "name": "classroom",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://classroom.google.com/h",
+               "visit_count": 0
+            } ],
+            "date_added": "13301663235896670",
+            "date_last_used": "0",
+            "date_modified": "13352581181305569",
+            "guid": "1ea1bf70-4c3e-4dd1-b720-4b2525196831",
+            "id": "8",
+            "name": "Synced Bookmarks",
+            "source": "unknown",
+            "type": "folder"
+         } ],
+         "date_added": "13404277584050174",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13404277584050174",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CjEKDgiIgQISCLi8uiqZAQAAEgAqGDd2QUFxSHp6QktaVWhXZmZVM09aL0E9PUgDoAYHErUBCBMSsAEKHEZVNUdUNGJBRVRmYUJqSlRZdjNOL3hTZUFjYz0SJDg2ZTZjMDI1LThlODgtNDkzYi1iYmVkLTIyZDUzN2NkMjg3MxgAIAAoADDBtrKUjTM4/tW8iPYwQP7VvIj2MEocTTRORlgzVVJPRGh2aVVzVkJvaHFjbEdMU1dvPVonIiX/////AAAABNl1dk5sR1pSckkxclQ2RDYxTFlwSFFsUDBHaDQ9ZfTwSyjCPgJgBRK1AQgSErABChxOUys3MTRZNUhEZitUV09ZWCtiZ1g2WThFWGc9EiQ0ODk5ZGY2NC1lMGY4LTQ4OTAtOTMwMy01ZGVjYjIzNGJkZWQYACAAKAAwjrKggYMyOOrVvIj2MEDq1byI9jBKHExjSiszdFVaYyttUWEzWFhLZWZGeGc5OUxGST1aJyIl/////wAAAASyMG1PaG9VV1NJNVlRQ1FwWVF2N21nVzZDTm9VPWV3cGyjwj4CYAUStAEIEBKvAQocZkc3Y3FWbG5oZ0lPQ1VjN0VkajlsVXNwRnRzPRIkMTNlYTI3YTItYWM2Ni00ODhkLWE4MTgtZTgwMGRjOTMxYWRiGAAgACgAMNnVobjHMDi71qG4xzBAu9ahuMcwShxaT3MvL1hzb255bWhJWm8zbkMvd0d1UkZwbG89WiYiJP////8AAAAEZEZrM3VFN3ozNk02aDFUdXdJUitnbUFIdC9jPWUAAAAAwj4CYAASrAEIDhKnAQoccU10NzYvbXJ2bE5FVllxNGt3Y0hPZFFaYXc0PRIkMWU0NjY5NjAtYzg2Mi00ZTFkLWExOTEtNTM2NTY4MDJkMWU1GAAgACgAMOCf67bHMDjuoOu2xzBA7qDrtscwShxnd2VrbG8raHJFK3FsNGZ1ZWJkUUV5cEFYRjQ9Wh4iHHVTTGp2Z255OGFvSGNSRk9RelAzdW5JRnZwVT1lAAAAAMI+AmAFEq0BCAsSqAEKHGJZM3hQaEZmZll1d1dtVlpCb21Hd0g4RENvTT0SJGFlOGM3YjRlLWNiYTMtNDUyNS05ZjNiLTg3ZmViZWM1YmQ1MxgAIAAoADDK5ZWZ2zE48p6VmdsxQPKelZnbMUocUTA5K1FDTVNibnVVZldjTUlQM09VQmZrVkpjPVofIh3bK2lwTWdna0FTQ3J5ZnZaSk42VjZWbjFQWmVVPWUER1j5wj4CYAUSrAEIDRKnAQocemhyMW04TUNXb1R2QmZsTTB0eUh6YnZEb2FzPRIkNWEwMDNhZWItZTY0YS00MDA0LThhODctYTBkNzE4ZTJlN2Q0GAAgACgAMNiG3bbHMDjbhNy2xzBA24TctscwShw5WDdyNy9ScHZmUkJRZmpYbUY3REt6Zmw2dk09Wh4iHHNkMGF0SXBhVG9GbVJDVWlwRktkU0lBNkFOND1loGbb6MI+AmAFEo4BCAESiQEKHHl4Si82ZnZrZWNyN2twNUVRekI0dFdMcGRiRT0SJGU4NzlhYmZlLWVkOTUtNTcwNC05YjMyLWIyZmQyMTAzYTI5ORgAIAAoADCg+oCZsjA4luLH1+wvQJbix9fsL0ocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPVoAZQAAAADCPgJgABKtAQgKEqgBChxkclNQbzdFMWIzUVY0UlNTeFo2NU9WRjd4Yk09EiQ0ZGY0ZjRkMS05MTE3LTQzYzItYjZkNS0wMjZjYzQyYWFhN2IYACAAKAAwt/nq1ZIzOKPQiqWpMUCj0IqlqTFKHHU5QjhUL0NEK3JtSE4wR1JERDdEcVJsMVdPdz1aHyIdtzVxS2ZWTUhOTnZWMHNKdWNtRXppbEpFeDg4cz1lBNKQIMI+AmAFEo4BCAMSiQEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SJDQ4YmNjN2NjLTYyMWUtNWIyMS05YzNmLTY2YjA5NjNjNjI1YRgAIAAoADCg+oCZsjA41+HH1+wvQNfhx9fsL0oceXpOQjAxY241NEE3Y1JVMHVUKy9QZ21UdFVvPVoAZQAAAADCPgJgABKtAQgIEqgBChxIb2l1Z0Z0Um02UlAwQU5NVDloOWcvY2Zxd1E9EiQxZWExYmY3MC00YzNlLTRkZDEtYjcyMC00YjI1MjUxOTY4MzEYACAAKAAw29vMwZ0wOIDdzMGdMECA3czBnTBKHDVNQ0loNHFXWVY1TjZiay9YaUlBWDZKL0VnUT1aHyIdtUlLN0k2czNmY3hwaGdVbUpCV25rczl2NVZ2WT1lAAAAAMI+AmAAErABCAwSqwEKHDJVMkVLSFc3K0tnM2dseXg5Z0QvREFWSi82ND0SJDdhMzEwYTBlLTc3NjEtNGI1MS1hYTAxLWRlOTMyMTQ2YTY4ORgAIAAoADC1g922xzA4jYTdtscwQI2E3bbHMEocK0FreU9wV2RRelFaSW00dVhFd3hnNlJ1OGFNPVoiIiD////+VkNaY05IU3ZBY29KZm1ISzI3dlhwMmR0MFhZPWUAAAAAwj4CYAASrAEIBxKnAQocOUlGZHJXbytVNmZJb3M2VDZzVHR6MzdjSDdJPRIkMTAwYWVkZDktMTI2Yy00ZDA0LTk4ZTgtN2RkY2FkYTJhNTI3GAAgACgAMNvbzMGdMDjn3MzBnTBA59zMwZ0wShxjVDYyczNZRWp4UlhZdlJJVjZiQnJVekR1TXM9Wh4iHGpCMzR0MjhCTTZTRmZrMEhhUjRmbXRjbjlRMD1lAAAAAMI+AmAAEo4BCAISiQEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SJGQ2NDYwZjNlLTgyMGUtNTE0Yi04ZTZhLWM3NjljNmIzZGNlYxgAIAAoADCg+oCZsjA49uHH1+wvQPbhx9fsL0ocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PVoAZQAAAADCPgJgABKtAQgPEqgBChxMOVJ3WkJ2VU9jMHp1L3R0dGZPNk9WaXlpMEk9EiQ3M2I2NjI5Zi01NjFlLTQwZmItYTQ5Ni1iMmY5NDcxMTdkYzgYACAAKAAw48vTuccwOMLM07nHMEDCzNO5xzBKHHZ0dVkrU2JOeGxqdWNrTnhZa29HRGZ3S2N3WT1aHyIdu3R2cG96elcvTWpKU2oxNHI3V0JZR3NCZ2YzWT1l4h7wSMI+AmAFEqwBCAkSpwEKHGo1aW1VTUZJN3U0aXkrZW5xOWlMT1NtYXoxUT0SJDJiZDYzNjc2LTE1ODAtNDE3MS05YTNmLTQ1ZjM0YTAxMTg4YxgAIAAoADD6oM62xzA416HOtscwQNehzrbHMEocRjg1ZnMzWjZFSDdyRXZhQkhydjdVbDNnZ2VVPVoeIhxuS0oyYk9TbFBNZEFTNmxuMkhGSzV1YVpweHM9ZfqR3tvCPgJgBRKsAQgREqcBChx1ckdCNlNWMHQ2SHFiMWpuUzFNV0tzTDVnT3c9EiQwMjRhOTE2My1jNWI0LTRlMjktODgwMy0zMmFiMjhjMGJlNjQYACAAKAAwhdmhuMcwOJPQoLjHMECT0KC4xzBKHFF1QjFDWW42ZDhJd0tYV2V5MGNQQUtCU1hjZz1aHiIcUkpiS2E4a1h2TmVmMWhub096QmhwL0h0ZGUwPWUAAAAAwj4CYAUSrAEIBhKnAQocTEYrYXQxRmJxK1hRdmEzMnFyNWxuZHFmcHBVPRIkNWE2ZTUxOWUtNzg5OS00MGY5LTk3MjEtYWYwNDIyOGE4YTM1GAAgACgAMNvbzMGdMDjD3MzBnTBAw9zMwZ0wShxJTVFPL0dWK1FHOWNqbzNNUHJpYmdRM1RKUE09Wh4iHDI5Z0tHdzFmLzhoQk43OWVMQ05xelRCK3A0MD1lAAAAAMI+AmAAMAA4AA==",
+   "version": 1
+}
